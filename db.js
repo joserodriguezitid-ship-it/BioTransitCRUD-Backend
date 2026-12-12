@@ -4,7 +4,7 @@ const mysql = require('mysql2');
 const conexion = mysql.createConnection({
     host: 'localhost',
     user: 'root',
-    password: 'demm_2026',
+    password: 'demmm',
     database: 'biotransit'
 });
 
